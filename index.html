@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GlowUp AI - The ultimate AI-powered self-improvement ecosystem. Analyze your face, body, and style, and get personalized 30-Day and Premium 90-Day Glow Up Plans.">
+    <meta name="keywords" content="Glow Up, AI Analysis, Face Rating, Looksmaxing, Fitness Plan, Style AI, Self Improvement">
+    <meta property="og:title" content="GlowUp AI - Ultimate Self-Improvement Platform">
+    <meta property="og:description" content="Unlock your genetic potential with AI-driven face, body, and style analysis.">
+    <meta name="theme-color" content="#07070a">
+    
+    <title>GlowUp AI - Ultimate Self-Improvement Platform</title>
+    
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div id="root">
+        <nav id="navbar" class="glass-nav">
+            <div class="nav-brand">
+                <i class="fa-solid fa-sparkles text-accent glow" style="margin-right: 8px;"></i>
+                <a href="#/" style="color: inherit; text-decoration: none;">GlowUp AI</a>
+            </div>
+            <div class="nav-links">
+                <a href="#/" class="nav-link">Home</a>
+                <a href="#/battle" class="nav-link"><i class="fa-solid fa-fire" style="color: #ff3366; margin-right: 5px;"></i> Battle</a>
+                <a href="#/premium" class="nav-link text-gold-gradient" style="font-weight: 800;">Premium</a>
+                <a href="#/login" class="nav-link" id="nav-login">Login</a>
+                <a href="#/dashboard" class="nav-link hidden" id="nav-dashboard">Dashboard</a>
+            </div>
+        </nav>
+        
+        <main id="app-container" class="page-transition">
+            <!-- Rendered React/Vanilla Content -->
+        </main>
+    </div>
+
+    <!-- Central Script Entry -->
+    <script src="js/views_modules/home.js"></script>
+    <script src="js/views_modules/layout.js"></script>
+    <script src="js/views_modules/dashboard.js"></script>
+    <script src="js/views_modules/face.js"></script>
+    <script src="js/views_modules/body.js"></script>
+    <script src="js/views_modules/plan.js"></script>
+    <script src="js/views_modules/coach_sim.js"></script>
+    <script src="js/views_modules/premium_battle.js"></script>
+    <script src="js/views_modules/interactions.js"></script>
+    
+    <script src="js/app.js"></script>
+</body>
+</html>
